@@ -1,0 +1,10 @@
+<p>skill-list works!</p>
+<h3>Compétences reçues</h3>
+
+@for (competence of competences(); track competence) {
+    
+  <!-- Au clic, on appelle la méthode qui émet l'output -->
+  <button (click)="selectionnerCompetence(competence)">
+    {{ competence }}
+  </button>
+}
